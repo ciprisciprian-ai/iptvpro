@@ -223,10 +223,8 @@ https://arwen1.panaka1.cfd/prx/usergenrnvdfki42man4l.m3u8
 #EXTVLCOPT:http-referrer=https://saruman1.tharen001.cfd/000/procinema.html
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
 https://saruman1.tharen001.cfd/porkynema/usergenrnd0ek16an4l.m3u8
-#EXTINF:-1 tvg-name="Pro TV" group-title="Generaliste",Pro TV
-#EXTVLCOPT:http-referrer=https://ultra3.ronanx1.cfd/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/102.0.5005.115 Safari/537.36
-https://epsilon1.visionxman1.cfd/porky/high/usergenx7240lrnd.m3u8
+#EXTINF:-1 tvg-name="PRO TV HD (1080p)" group-title="Generaliste",PRO TV HD (1080p)
+http://91.235.165.117:8001/play/a08s/index.m3u8
 #EXTINF:-1 tvg-name="Rapsodia Tv" group-title="Muzica Folclorica",Rapsodia Tv
 http://92.86.248.141:8080/ram/playlist.m3u8
 #EXTINF:-1 tvg-name="Realitatea Live (Moldova)" group-title="Generaliste",Realitatea Live (Moldova)
