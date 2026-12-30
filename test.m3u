@@ -1,359 +1,180 @@
 #EXTM3U
-
-#EXTINF:-1 group-title="Generaliste",Pro TV
-#EXTVLCOPT:http-referrer=https://ultra3.ronanx1.cfd/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/102.0.5005.115 Safari/537.36
-https://epsilon1.visionxman1.cfd/porky/high/usergenx7240lrnd.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Antena 1
-#EXTVLCOPT:http-referrer=https://canale-tv.net/
-https://ceres1.vizionman.cfd/ah1/usergenx304Jtlrnd.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Antena Stars
-#EXTVLCOPT:http-referrer=https://canale-tv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-https://saruman1.tharen001.cfd/antstar/usergenrxl7m94sq.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Prima TV
-#EXTVLCOPT:http-referrer=https://saruman1.tharen001.cfd/000/prima.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://saruman1.tharen001.cfd/prima/usergenrnd8qxl92r.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Pro Arena
-#EXTVLCOPT:http-referrer=https://arwen1.panaka.cfd/000/xena-prx.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://arwen1.panaka1.cfd/prx/usergenrnvdfki42man4l.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Happy Channel
-#EXTVLCOPT:http-referrer=https://saruman1.tharen001.cfd/000/hap.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36
-https://saruman1.tharen001.cfd/hap/usergenrnd2gd3ogS7bkd.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Kanal D
-https://stream1.kanald.ro/iphone/knd-live.m3u8
-
-#EXTINF:-1 group-title="Generaliste",TVR 1
-https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="Generaliste",TVR 2
-https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/chunklist_b5160000.m3u8
-
-#EXTINF:-1 group-title="Generaliste",TVR 3
-https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="Generaliste",TVR Moldova
-https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Agro TV
-https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
-
-#EXTINF:-1 group-title="Generaliste",A7TV
+#EXTINF:-1 tvg-id="A7TV.ro@SD",A7TV (1080p)
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Atomic Academy
-https://atomic.streamnet.ro/academia.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Bucovina TV
-https://www.bucovinatv.ro/proxy/video/playlist.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Nasul TV
-https://live.nasul.tv/live/stream.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Intermedia TV
-http://83.103.150.208:8080/stream/ram/playlist.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Moldova 1
-https://v.trm.md/static/streaming-playlists/hls/6b3b523a-6a02-444c-8129-8354bbeffbc9/master.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Moldova 2
-https://v.trm.md/static/streaming-playlists/hls/937e4e0e-7174-4fb2-a299-480e68b49ecb/master.m3u8
-
-#EXTINF:-1 group-title="Generaliste",Realitatea Live Moldova
-https://realitatealive.md/tv/rlive.m3u8
-
-#EXTINF:-1 group-title="Știri",Antena 3
-#EXTVLCOPT:http-referrer=https://alpha1.cool-itv.com/000/xena-ant3.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
-https://alpha1.cool-itv.com/an3/high/usergen801l41hcrnd.m3u8
-
-#EXTINF:-1 group-title="Știri",Digi 24
-#EXTVLCOPT:http-referrer=https://filme24.club/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:89.0) Gecko/20100101 Firefox/89.0
-https://edge-ar.rcs-rds.ro/digi24ar/hq.m3u8
-
-#EXTINF:-1 group-title="Știri",Aleph News
+#EXTINF:-1 tvg-id="AgroTV.ro@SD",Agro TV (360p) [Not 24/7]
+https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
+#EXTINF:-1 tvg-id="AlephBusiness.ro@SD",Aleph Business (1280p)
+https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AlephNews.ro@SD",Aleph News (720p)
 https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8
-
-#EXTINF:-1 group-title="Știri",B1 TV
-#EXTVLCOPT:http-referrer=https://saruman1.tharen001.cfd/000/b1.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://saruman1.tharen001.cfd/b1/usergenrnd840zwl3m.m3u8
-
-#EXTINF:-1 group-title="Știri",Prima News
-#EXTVLCOPT:http-referrer=https://thor1.syndula001.cfd/000/prnews.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.3
-https://thor1.syndula001.cfd/prnews/usergenx2klq7rnd.m3u8
-
-#EXTINF:-1 group-title="Știri",Realitatea Plus
-#EXTVLCOPT:http-referrer=https://flash1.bogulus1.cfd/000/1reality.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://flash1.bogulus1.cfd/realy/usergenrx0j3qt.m3u8
-
-#EXTINF:-1 group-title="Știri",Romania TV
-#EXTVLCOPT:http-referrer=https://cronos.mangora1.cfd/000/1rteve.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://cronos.mangora1.cfd/rtv/usergendx473dx9qrnd.m3u8
-
-#EXTINF:-1 group-title="Sport",Digi Sport 1
-#EXTVLCOPT:http-referrer=https://kuruk1.xn--okq6e.shop/000/1kuk1.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/105.0.0.0 Safari/537.36
-https://kuruk1.xn--okq6e.shop/kuk1/usergendx419snx12kdgwqrnd.m3u8
-
-#EXTINF:-1 group-title="Sport",Digi Sport 2
-#EXTVLCOPT:http-referrer=https://kuruk1.xn--okq6e.shop/000/1kuk2.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36
-https://kuruk1.xn--okq6e.shop/kuk2/usergendx0ul1ltsDx9lgcdwqrnd.m3u8
-
-#EXTINF:-1 group-title="Sport",Digi Sport 3
-#EXTVLCOPT:http-referrer=https://pu1se1.xn--ukq5h.shop/000/1kuk3.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36
-https://pu1se1.xn--ukq5h.shop/kuk3/usergendxt1v7slq2rnd.m3u8
-
-#EXTINF:-1 group-title="Sport",Digi Sport 4
-#EXTVLCOPT:http-referrer=https://tvron.me/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:157.0) Gecko/20100101 Firefox/157.0
-https://dokagents.site/live/digisport4/mono.m3u8
-
-#EXTINF:-1 group-title="Sport",Eurosport 1
-#EXTVLCOPT:http-referrer=https://kuruk1.xn--okq6e.shop/000/1er1.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:138.0) Gecko/20100101 Firefox/138.0
-https://kuruk1.xn--okq6e.shop/er01/usergendx07slkgx24dqrnd.m3u8
-
-#EXTINF:-1 group-title="Sport",Eurosport 2
-#EXTVLCOPT:http-referrer=https://kuruk1.xn--okq6e.shop/000/1er2.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.6478.61 Safari/537.36
-https://kuruk1.xn--okq6e.shop/er02/usergenje03xj2dqrnd.m3u8
-
-#EXTINF:-1 group-title="Sport",Prima Sport 1
-#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/puk1.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://iron1.xn--x2rw19a.space/puk1/usergenrx0cir27aq.m3u8
-
-#EXTINF:-1 group-title="Sport",Prima Sport 2
-#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/puk2.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36
-https://iron1.xn--x2rw19a.space/puk2/usergenrnd0clv03fyt.m3u8
-
-#EXTINF:-1 group-title="Sport",Prima Sport 3
-#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/puk3.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:144.0) Gecko/20100101 Firefox/144.0
-https://iron1.xn--x2rw19a.space/puk3/usergenrx4t0l8sybkr.m3u8
-
-#EXTINF:-1 group-title="Sport",Prima Sport 4
-#EXTVLCOPT:http-referrer=https://pu1se1.xn--ukq5h.shop/000/1puk4.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:144.0) Gecko/20100101 Firefox/144.0
-https://pu1se1.xn--ukq5h.shop/puk4/usergendx3j2x4tqrnd.m3u8
-
-#EXTINF:-1 group-title="Sport",Prima Sport 5
-#EXTVLCOPT:http-referrer=https://pu1se1.xn--ukq5h.shop/000/1puk5.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://pu1se1.xn--ukq5h.shop/puk5/usergen0grnd8l2y6gw.m3u8
-
-EXTINF:-1 group-title="Filme",AMC
-#EXTVLCOPT:http-referrer=https://saruman1.tharen001.cfd/000/amece.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8
-
-#EXTINF:-1 group-title="Filme",AXN
-#EXTVLCOPT:http-referrer=https://canale-tv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
-
-#EXTINF:-1 group-title="Filme",AXN Black
-#EXTVLCOPT:http-referrer=https://saruman1.tharen001.cfd/000/axblack.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8
-
-#EXTINF:-1 group-title="Filme",AXN White
-#EXTVLCOPT:http-referrer=https://onyx1.mofta001.cfd/000/axalb.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8
-
-#EXTINF:-1 group-title="Filme",Acasă TV
-#EXTVLCOPT:http-referrer=https://alpha1.cool-itv.com/000/xena-acasa.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:104.0) Gecko/20100101 Firefox/104.0
-https://alpha1.cool-itv.com/acasa/usergenx3e7g4rnd.m3u8
-
-#EXTINF:-1 group-title="Filme",Bollywood RO
-#EXTVLCOPT:http-referrer=https://canale-tv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://flash1.bogulus1.cfd/boly/usergenr9j8s2t.m3u8
-
-#EXTINF:-1 group-title="Filme",Cinemax
-#EXTVLCOPT:http-referrer=https://cronos.mangora1.cfd/000/1cx1.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8
-
-#EXTINF:-1 group-title="Filme",Cinemax 2
-#EXTVLCOPT:http-referrer=https://canale-tv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
-https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
-
-#EXTINF:-1 group-title="Filme",Comedy Central
-#EXTVLCOPT:http-referrer=https://canale-tv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://saruman1.tharen001.cfd/comedi/usergenrx7zo1kr.m3u8
-
-#EXTINF:-1 group-title="Filme",Comedy Play
-https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
-
-#EXTINF:-1 group-title="Filme",Epic Drama
-#EXTVLCOPT:http-referrer=https://canale-tv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://atlantida1.aquax1.cfd/epi/usergendxt1v8klq6rnd.m3u8
-
-#EXTINF:-1 group-title="Filme",Film Cafe
-#EXTVLCOPT:http-referrer=https://canale-tv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://atlantida1.aquax1.cfd/cofyfilm/usergendxn8lzrnd.m3u8
-
-#EXTINF:-1 group-title="Filme",Film Now
-#EXTVLCOPT:http-referrer=https://tvron.ro/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://cdn.simtsunete.top/fqtQnU5UwQ/AgX7chN8S8/92.m3u8
-
-#EXTINF:-1 group-title="Filme",Filmbox Hits
-#EXTVLCOPT:http-referrer=https://onyx1.mofta001.cfd/000/fboyp.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
-https://onyx1.mofta001.cfd/fboyp/usergendl2kx0ta67js9c.m3u8
-
-#EXTINF:-1 group-title="Filme",Filmbox Emotion
-#EXTVLCOPT:http-referrer=https://onyx1.mofta001.cfd/000/fboye.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:157.0) Gecko/20100101 Firefox/157.0
-https://onyx1.mofta001.cfd/fboye/usergendlg8sl1ks0tv7sr8n.m3u8
-
-#EXTINF:-1 group-title="Filme",HBO
-#EXTVLCOPT:http-referrer=https://thor1.syndula001.cfd/000/h1.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Safari/537.36
-https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
-
-#EXTINF:-1 group-title="Filme",HBO 2
-#EXTVLCOPT:http-referrer=https://onyx1.mofta001.cfd/000/h2.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8
-
-#EXTINF:-1 group-title="Filme",HBO 3
-#EXTVLCOPT:http-referrer=https://galandriel1.thobias001.cfd/000/1h3.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8
-
-#EXTINF:-1 group-title="Filme",Pro Cinema
-#EXTVLCOPT:http-referrer=https://saruman1.tharen001.cfd/000/procinema.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://saruman1.tharen001.cfd/porkynema/usergenrnd0ek16an4l.m3u8
-
-#EXTINF:-1 group-title="Documentare",BBC Earth
-#EXTVLCOPT:http-referrer=https://saruman1.tharen001.cfd/000/ert.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.6478.61 Safari/537.36
-https://saruman1.tharen001.cfd/ert/usergenrx8ofzq1kr.m3u8
-
-#EXTINF:-1 group-title="Documentare",Discovery Channel
-#EXTVLCOPT:http-referrer=https://saruman1.tharen001.cfd/000/disc.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8
-
-#EXTINF:-1 group-title="Documentare",Discovery ID
-#EXTVLCOPT:http-referrer=https://onyx1.mofta001.cfd/000/cry.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36
-https://onyx1.mofta001.cfd/cryme/usergendxn0487rnd.m3u8
-
-#EXTINF:-1 group-title="Documentare",History
-#EXTVLCOPT:http-referrer=https://galandriel1.thobias001.cfd/000/1hyst.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/102.0.5005.115 Safari/537.36
-https://galandriel1.thobias001.cfd/hystor/usergendxc9g8rnd.m3u8
-
-#EXTINF:-1 group-title="Documentare",National Geographic
-#EXTVLCOPT:http-referrer=https://onyx1.mofta001.cfd/000/ngeo.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:138.0) Gecko/20100101 Firefox/138.0
-https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
-
-#EXTINF:-1 group-title="Documentare",NatGeo Wild
-#EXTVLCOPT:http-referrer=https://flash1.bogulus1.cfd/000/1uild.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
-
-#EXTINF:-1 group-title="Documentare",Fishing and Hunting
-#EXTVLCOPT:http-referrer=https://arwen1.panaka001.cfd/000/fishy.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://arwen1.panaka001.cfd/fishy/usergenrpz6q.m3u8
-
-#EXTINF:-1 group-title="Documentare",Travel Channel
-#EXTVLCOPT:http-referrer=https://cronos.mangora1.cfd/000/1travil.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
-
-#EXTINF:-1 group-title="Documentare",Viasat Explore
-#EXTVLCOPT:http-referrer=https://arwen1.panaka001.cfd/000/vexpl.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.6478.61 Safari/537.36
-https://arwen1.panaka001.cfd/vexplr/usergenrnd7ke5lgt.m3u8
-
-#EXTINF:-1 group-title="Documentare",Viasat Nature
-#EXTVLCOPT:http-referrer=https://arwen1.panaka001.cfd/000/vhis.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.6478.61 Safari/537.36
-https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8
-
-#EXTINF:-1 group-title="Documentare",Viasat History
-#EXTVLCOPT:http-referrer=https://arwen1.panaka001.cfd/000/vnature.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.6478.61 Safari/537.36
-https://arwen1.panaka001.cfd/vnature/usergenrnd2g9eqk.m3u8
-
-#EXTINF:-1 group-title="Desene Animate",Cartoonito
-#EXTVLCOPT:http-referrer=https://canale-tv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
-
-#EXTINF:-1 group-title="Desene Animate",Duck TV
-#EXTVLCOPT:http-referrer=https://arwen1.panaka001.cfd/000/duk.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:144.0) Gecko/20100101 Firefox/144.0
-https://arwen1.panaka001.cfd/duk/usergenz9ak7fxt.m3u8
-
-#EXTINF:-1 group-title="Desene Animate",Minimax
-#EXTVLCOPT:http-referrer=https://atlantida1.aquax001.shop/000/minmax.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
-
-#EXTINF:-1 group-title="Muzică",1Ro Music Channel
-#EXTVLCOPT:http-referrer=https://rds.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-https://p10.stirilepe.net/musicchannelsd/video.m3u8
-
-#EXTINF:-1 group-title="Muzică",Atomic TV
+#EXTINF:-1 tvg-id="AlfaOmegaTV.ro@SD",Alfa Omega TV (1080p) [Not 24/7]
+https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8
+#EXTINF:-1 tvg-id="AngelusTV.ro@SD",Angelus TV (1080p)
+https://video.angelustv.ro/hls/angelustv.m3u8
+#EXTINF:-1 tvg-id="AntenaInternational.ro@SD",Antena International (720P)
+https://stream1.antenaplay.ro/as/asrolive1/playlist.m3u8
+#EXTINF:-1 tvg-id="AntenaMonden.ro@SD",Antena Monden (720p)
+https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8
+#EXTINF:-1 tvg-id="AtomicAcademyTV.ro@SD",Atomic Academy TV (480p)
+https://atomic.streamnet.ro/academia.m3u8
+#EXTINF:-1 tvg-id="AtomicTV.ro@SD",Atomic TV (360p)
 https://atomic.streamnet.ro/atomictv.m3u8
-
-#EXTINF:-1 group-title="Muzică",Hit Music Channel
-#EXTVLCOPT:http-referrer=https://cronos.mangora1.cfd/000/1hitivi.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://cronos.mangora1.cfd/hitivi/usergendhh62jfcs5rnd.m3u8
-
-#EXTINF:-1 group-title="Muzică",Kiss TV
-#EXTVLCOPT:http-referrer=https://tv.broadcasting.ro/a629c031-2170-4ee9-a36d-87a891aa3131.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="BollywoodHD.ro@SD",Bollywood HD (1080p)
+http://103.213.31.109:90/BollywoodHD/playlist.m3u8
+#EXTINF:-1 tvg-id="BollywoodHD.ro@Russia",Bollywood HD Russia (576p)
+https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
+#EXTINF:-1 tvg-id="BoomTV.ro@HD",Boom TV (1080p)
+#EXTVLCOPT:http-referrer=https://tvboom.ro/
+https://tvboom.ro/live-tv/live.m3u8
+#EXTINF:-1 tvg-id="BucovinaTV.ro@SD",Bucovina TV (576i)
+https://www.bucovinatv.ro/proxy/video/playlist.m3u8
+#EXTINF:-1 tvg-id="ColumnaTV.ro@SD",Columna TV
+https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="CredoTV.ro@SD",Credo TV (720p) [Not 24/7]
+http://cdn.credonet.tv:1935/ctv/livecredo/playlist.m3u8
+#EXTINF:-1 tvg-id="CredoTV.ro@SD",Credo TV (720p) [Not 24/7]
+https://5bb3298db4821.streamlock.net/ctv/livecredo/playlist.m3u8
+#EXTINF:-1 tvg-id="CredoTV.ro@SD",Credo TV
+https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8
+#EXTINF:-1 tvg-id="Digi24.ro@SD",Digi 24 (720p)
+https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
+#EXTINF:-1 tvg-id="DigiSport1.ro@SD",Digi Sport 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 VLC/3.0.21 LibVLC/3.0.21
+https://7nyaler.streamhostingcdn.top/stream/79/index.m3u8
+#EXTINF:-1 tvg-id="DottoTV.ro@SD",Dotto TV (1080p)
+https://live.dottotv.ro/index.m3u8
+#EXTINF:-1 tvg-id="EMITV.ro@SD",EMI TV
+https://astra.emitv.ro/hls/emi/index.m3u8
+#EXTINF:-1 tvg-id="TVSE.ro@SD",Exploris (576p) [Not 24/7]
+http://89.38.8.130:39419
+#EXTINF:-1 tvg-id="HD365TV.ro@SD",HD365 TV
+https://s2.netstreaming.eu/hd365.m3u8
+#EXTINF:-1 tvg-id="HelloTaste.ro@SD",Hello Taste (720p)
+https://stream1.antenaplay.ro/live/HelloTaste/playlist.m3u8
+#EXTINF:-1 tvg-id="Hunedoara1.ro@SD",Hunedoara 1 (480p) [Not 24/7]
+https://netstreaming.eu/hd1.m3u8
+#EXTINF:-1 tvg-id="IasiTVLife.ro@SD",IasiTV Life (1080p) [Not 24/7]
+https://tv.streambox.ro/hls/itv/index.m3u8
+#EXTINF:-1 tvg-id="ImpactTV.ro@HD",Impact TV (1080p)
+#EXTVLCOPT:http-referrer=https://tvimpact.ro/
+https://live.tvimpact.ro:8088/hevc/index.m3u8
+#EXTINF:-1 tvg-id="ImpactTVDance.ro@SD",Impact TV Dance (1080p)
+https://online.tvimpact.live/hls/dancetv.m3u8
+#EXTINF:-1 tvg-id="ImpactTVManele.ro@SD",Impact TV Manele (1080p)
+https://online.tvimpact.live/hls/impact_tv.m3u8
+#EXTINF:-1 tvg-id="InformatiaTV.ro@SD",Informatia TV
+https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8
+#EXTINF:-1 tvg-id="JOBTV.ro@SD",JOB TV (1080p)
+https://jobtvserver.eu/hls/stream.m3u8
+#EXTINF:-1 tvg-id="KanalD.ro@SD",Kanal D (480p)
+https://stream1.kanald.ro/iphone/knd-live.m3u8
+#EXTINF:-1 tvg-id="KanalD2.ro@SD",Kanal D2 (1080i)
+https://stream2.kanald.ro/iphone/knd2-live.m3u8
+#EXTINF:-1 tvg-id="KapitalTV.ro@SD",Kapital TV (1080p)
+#EXTVLCOPT:http-referrer=https://kapitaltv.ro/
+https://1a-1791.com/live/qt9k24wa/live-hls/41w5-c26y/chunklist_i1_DVR.m3u8
+#EXTINF:-1 tvg-id="KissTV.ro@SD",Kiss TV (1080p)
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
-
-#EXTINF:-1 group-title="Muzică",Rock TV
-#EXTVLCOPT:http-referrer=https://tv.broadcasting.ro/85c83a80-4f71-4f2d-a8d6-43f676896bcb.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="LightChannel.ro@SD",Light Channel (480p) [Not 24/7]
+http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8
+#EXTINF:-1 tvg-id="LiraTV.es@SD",LiraTV (720p)
+https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
+#EXTINF:-1 tvg-id="MagicTV.ro@SD",Magic TV (720p)
+https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
+#EXTINF:-1 tvg-id="MetropolaTV.ro@SD",Metropola TV (1080p) [Not 24/7]
+https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8
+#EXTINF:-1 tvg-id="Mireasa.ro@SD",Mireasa (720p)
+https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
+#EXTINF:-1 tvg-id="MISATV.ro@SD",MISA TV
+https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
+#EXTINF:-1 tvg-id="MuscelTV.ro@SD",Muscel TV (720p)
+https://cdn.streamnet.pro/musceltv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="NasulTV.ro@SD",Nasul TV (720p) [Not 24/7]
+https://live.nasul.tv/live/stream.m3u8
+#EXTINF:-1 tvg-id="NovaTVBrasov.ro@SD",Nova TV Brasov (576p) [Not 24/7]
+http://novapress.ro:2022/live/nova/playlist.m3u8
+#EXTINF:-1 tvg-id="ObservatorNews.ro@SD",Observator News (360p)
+https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
+#EXTINF:-1 tvg-id="PROTVNews.ro@SD",Pro TV News (1080p)
+https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0
+#EXTINF:-1 tvg-id="PROFI24TV.ro@SD",PROFI 24 TV
+https://live.ro24tv.ro/hls/stream.m3u8
+#EXTINF:-1 tvg-id="QubTV.ro@SD",Qub TV
+https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8
+#EXTINF:-1 tvg-id="RadioFxNet.ro@HD",Radio Fx Net (720p)
+https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
+#EXTINF:-1 tvg-id="RealitateaPlus.ro@SD",Realitatea Plus (720p)
+https://stream.realitatea.net/realitatea/plus_md/ts:playlist.m3u8
+#EXTINF:-1 tvg-id="RealitateaSportiva.ro@SD",Realitatea Sportiva (720p)
+https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
+#EXTINF:-1 tvg-id="RealitateaStar.ro@SD",Realitatea Star (576i)
+https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8
+#EXTINF:-1 tvg-id="RockTV.ro@SD",Rock TV (720p)
 https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8
-
-#EXTINF:-1 group-title="Muzică",U TV
-#EXTVLCOPT:http-referrer=https://cronos.mangora1.cfd/000/1utivi.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:144.0) Gecko/20100101 Firefox/144.0
-https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8
-
-#EXTINF:-1 group-title="Muzică",Zu TV
-#EXTVLCOPT:http-referrer=https://saruman1.tharen001.cfd/000/zzz.html
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:144.0) Gecko/20100101 Firefox/144.0
-https://saruman1.tharen001.cfd/zzz/usergenrx8c0k3lkr.m3u8
-
-#EXTINF:-1 group-title="Muzică",Moldova Hit FM
-https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
+#EXTINF:-1 tvg-id="ROTVValencia.es@SD",ROTV Valencia (720p)
+https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
+#EXTINF:-1 tvg-id="SperantaTV.ro@SD",SperantaTV (1080p)
+https://jstre.am/live/jsl:2gNjpghXRLE.m3u8
+#EXTINF:-1 tvg-id="SuperTV.ro@SD",Super TV (1080i) [Not 24/7]
+#EXTVLCOPT:http-referrer=https://supertv.ro
+https://live.supertv.ro/live/supertv/playlist.m3u8
+#EXTINF:-1 tvg-id="SuperTV.ro@SD",Super TV (576p)
+http://iptv.supertv.ro:8000/play/a001/index.m3u8
+#EXTINF:-1 tvg-id="Tele7ABCHD.ro@SD",Tele7ABC HD (720p)
+https://live.tele7abc.ro/hls/stream/index.m3u8
+#EXTINF:-1 tvg-id="TeleMBotosani.ro@SD",TeleM Botosani (540p) [Not 24/7]
+http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleMoldovaPlus.ro@SD",TeleMoldova + [Geo-blocked]
+https://vdo.ssl-stream.com:3247/stream/play.m3u8
+#EXTINF:-1 tvg-id="Telestar1.ro@SD",Telestar1
+https://dvb.tennet.ro/mobile_tv/telestar.m3u8
+#EXTINF:-1 tvg-id="TraditionalTV.ro@SD",Traditional TV (1080p)
+http://83.103.149.75:8085/udp/239.30.0.9:4000
+#EXTINF:-1 tvg-id="TVBuzau.ro@SD",TV Buzau (576p)
+http://78.96.33.89:8080
+#EXTINF:-1 tvg-id="TVSUD.ro@SD",TV SUD (1080p) [Geo-blocked]
+https://stream2.live-stream.ro/WebRTCApp/streams/118334672595255049029831.m3u8
+#EXTINF:-1 tvg-id="TVPlusSuceava.ro@SD",TVPlus Suceava (576p)
+http://85.186.22.140/testing/pl5/playlist/ram/playlist.m3u8
+#EXTINF:-1 tvg-id="TVPlusSuceava.ro@SD",TVPlus Suceava (576p)
+http://85.186.146.34:8080
+#EXTINF:-1 tvg-id="TVR1.ro@SD",TVR 1
+https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVR2.ro@SD",TVR 2
+https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVR3.ro@SD",TVR 3
+https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRCluj.ro@SD",TVR Cluj
+https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRCraiova.ro@SD",TVR Craiova
+https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRCultural.ro@SD",TVR Cultural
+https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRFolclor.ro@SD",TVR Folclor
+https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRIasi.ro@SD",TVR Iasi (1080p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://www.tvrplus.ro/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; rv:126.0) Gecko/20100101 Firefox/126.0
+https://tvr-tvriasi.cdn.zitec.com/live/tvriasi/main.m3u8
+#EXTINF:-1 tvg-id="TVRIasi.ro@SD",TVR Iasi (1080p) [Not 24/7]
+http://82.208.141.70:8778/1.m3u8
+#EXTINF:-1 tvg-id="TVRIasi.ro@SD",TVR Iasi
+https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRInfo.ro@SD",TVR Info
+https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRInternational.ro@SD",TVR International
+https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRSport.ro@SD",TVR Sport
+https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRTarguMures.ro@SD",TVR Targu-Mures
+https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRTimisoara.ro@SD",TVR Timisoara
+https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSat.ro@SD",TVSat (576p) [Not 24/7]
+http://89.38.8.130:39443
+#EXTINF:-1 tvg-id="RadioRomaniaAntenaSatelor.ro@720p",Radio Romania Antena Satelor (720p) [Not 24/7]
+https://stream3.srr.ro/live/AntenaSatelor/playlist.m3u8
+#EXTINF:-1 tvg-id="ComedyPlay.ro@SD",Comedy Play (576i)
+https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
+#EXTINF:-1 tvg-id="Tele7music.ro@SD",Tele7music (576i)
+https://live.tele7music.ro/hls/stream/index.m3u8
